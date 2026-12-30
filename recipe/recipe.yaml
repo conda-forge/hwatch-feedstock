@@ -1,7 +1,7 @@
 schema_version: 1
 
 context:
-  version: "0.4.2"
+  version: "0.4.3"
 
 package:
   name: hwatch
@@ -9,7 +9,7 @@ package:
 
 source:
   url: https://github.com/blacknon/hwatch/archive/refs/tags/${{ version }}.tar.gz
-  sha256: b13a492ac1fded05ee072c904f61f227a1a5119c6767c2dbed03eb2e7c261a1f
+  sha256: 380b3f7b37a595d553e5cd30846418fe8a098dcdaeecc9b2120afecabe970bd4
 
 build:
   number: 0
